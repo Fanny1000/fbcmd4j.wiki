@@ -1,0 +1,1 @@
+Esta aplicación consiste en poder publicar texto o un link en tu Perfil de Facebook o bien poner guardar un número determinado de publicaciones de tu Wall o Perfil, debes hacer un login para poder identificarte y solo se guardaran en tu computador las publicaciones o información seleccionada
